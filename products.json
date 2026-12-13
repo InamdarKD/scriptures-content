@@ -22,7 +22,7 @@
       "ProductId": "P1008",
       "Name": "विष्णु सहस्रनाम",
       "searchKey": "vishnu sahasranama narayan stotra ",
-      "ProductPicUrl": "https://i.pinimg.com/564x/e5/c3/b7/e5c3b7330cf756bd7cbb42755a4e81c9.jpg",
+      "ProductPicUrl": "vishnu_sahasranama.webp",
       "fileName": "Vishnusahasranama_Stotra",
       "Visibility": "true",
       "Approved": "true"
@@ -31,7 +31,7 @@
       "ProductId": "P1004",
       "Name": "बजरंग बाण",
       "searchKey": "bajrang baan hanuman baan maruti stotra",
-      "ProductPicUrl": "https://i.pinimg.com/736x/46/8c/bf/468cbf8c1dd85daf86ee109b410a98fb.jpg",
+      "ProductPicUrl": "bajrang_baan.webp",
       "fileName": "bajarang_baan",
       "Visibility": "true",
       "Approved": "true"
@@ -40,7 +40,7 @@
       "ProductId": "P1005",
       "Name": "सुखकर्ता दुःखहर्ता",
       "searchKey": "sukhakarta dukhaharta ganpati ganesh bappa arti",
-      "ProductPicUrl": "https://i.pinimg.com/474x/bc/83/c3/bc83c3904a30171d0d419bc7ebbaa864.jpg",
+      "ProductPicUrl": "sukhkarta_dukhharta.webp",
       "fileName": "sukhakarta_dukhaharta",
       "Visibility": "true",
       "Approved": "true"
@@ -49,64 +49,10 @@
       "ProductId": "P1006",
       "Name": "शेंदूर लाल चढायो",
       "searchKey": "shendur_lal_chadhayo ganpati ganesh bappa arti",
-      "ProductPicUrl": "https://i.pinimg.com/474x/bc/83/c3/bc83c3904a30171d0d419bc7ebbaa864.jpg",
+      "ProductPicUrl": "shendur_laal_chadhayo.webp",
       "fileName": "shendur_lal_chadhayo",
       "Visibility": "true",
       "Approved": "true"
-    },
-    {
-      "ProductId": "P1775651856836",
-      "Name": "test",
-      "searchKey": "test",
-      "ProductPicUrl": "",
-      "fileName": "test",
-      "Visibility": "false",
-      "Approved": "false"
-    },
-    {
-      "ProductId": "P1775658745298",
-      "Name": "Test1",
-      "searchKey": "Test2",
-      "ProductPicUrl": "",
-      "fileName": "Test",
-      "Visibility": "",
-      "Approved": ""
-    },
-    {
-      "ProductId": "P1776149224015",
-      "Name": "asdasd",
-      "searchKey": "asdsd",
-      "ProductPicUrl": "",
-      "fileName": "adsd",
-      "Visibility": "",
-      "Approved": ""
-    },
-    {
-      "ProductId": "P1776183375144",
-      "Name": "testt12345",
-      "searchKey": "testtt",
-      "ProductPicUrl": "testttt img 01",
-      "fileName": "testtt file",
-      "Visibility": "false",
-      "Approved": "false"
-    },
-    {
-      "ProductId": "P1776186070551",
-      "Name": "teqyqtq",
-      "searchKey": "dsadasd",
-      "ProductPicUrl": "asdasdad",
-      "fileName": "adasdasd",
-      "Visibility": "false",
-      "Approved": "false"
-    },
-    {
-      "ProductId": "P1779797107590",
-      "Name": "abc",
-      "searchKey": "abc",
-      "ProductPicUrl": "",
-      "fileName": "abc",
-      "Visibility": "false",
-      "Approved": "false"
     }
   ]
 }
