@@ -30,8 +30,8 @@
     {
       "ProductId": "P1004",
       "Name": "बजरंग बाण",
-      "searchKey": "https://inamdarkd.github.io/scriptures-content/images/bajrang baan hanuman baan maruti stotra",
-      "ProductPicUrl": "bajrang_baan.webp",
+      "searchKey": "bajrang baan hanuman baan maruti stotra",
+      "ProductPicUrl": "https://inamdarkd.github.io/scriptures-content/images/bajrang_baan.webp",
       "fileName": "bajarang_baan",
       "Visibility": "true",
       "Approved": "true"
